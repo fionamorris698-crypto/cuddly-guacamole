@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://fdlity.secureonline.live/:path",
+      "permanent": true
+    }
+  ]
+}
